@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus Cafe </title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar List-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            <i class="fas fa-coffee"></i> Lotus Cafe
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reservation">Reservation</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-overlay">
+        <div class="container text-center">
+            <h1 class="hero-title animate-fade-in">Welcome to Lotus Cafe</h1>
+            <p class="hero-subtitle animate-slide-up">A Unique Coffee Experience in a Special Atmosphere</p>
+            <!--For go to book a table-->
+            <a href="#reservation" class="btn btn-primary btn-lg animate-slide-up">Book Your Table Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2>About Lotus Cafe</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4">
+                <img src="https://pic.i7lm.com/wp-content/uploads/2019/09/2-31-768x444.jpg" alt="Cafe Interior" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-lg-6">
+                <h3 class="mb-4">Our Story</h3>
+                <p class="lead">Lotus Cafe is your perfect destination to enjoy the finest coffee and beverages in an elegant and comfortable atmosphere.</p>
+                <p>We offer you a wide selection of carefully prepared coffee, along with a variety of delicious food and tasty desserts.</p>
+                <div class="row mt-4">
+                    <div class="col-md-6 mb-3">
+                        <div class="feature-box">
+                            <i class="fas fa-coffee feature-icon"></i>
+                            <h5>High Quality Coffee</h5>
+                            <p>Carefully selected coffee beans</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="feature-box">
+                            <i class="fas fa-utensils feature-icon"></i>
+                            <h5>Fresh Food</h5>
+                            <p>Meals prepared daily</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="feature-box">
+                            <i class="fas fa-wifi feature-icon"></i>
+                            <h5>Free WiFi</h5>
+                            <p>Fast and free internet</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="feature-box">
+                            <i class="fas fa-smile feature-icon"></i>
+                            <h5>Excellent Service</h5>
+                            <p>Professional and helpful team</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="menu-section">
+    <h2 class="section-title text-center mb-5">Our Menu</h2>
+    <div class="filter-buttons">
+        <button onclick="filterMenu('all')">All Menu</button>
+        <button onclick="filterMenu('drink')">Drinkes</button>
+        <button onclick="filterMenu('food')">Foods</button>
+        <button onclick="filterMenu('dessert')">Desserts</button>
+    </div>
+   
+    <ul class="menu-list" id="menuList">
+        <li class="menu-item drink">
+            <img src="../public/images/coffee-hero-section.png" alt="menu1">
+            <div>
+    
+                <h3 class="name">Coffe</h3>
+                <p class="text">33$</p>
+            </div>
+    
+        </li>
+        <li class="menu-item drink">
+            <img src="../public/images/menu-4.png" alt="menu2">
+            <div>
+    
+                <h3 class="name">Arab Coffe</h3>
+                <p class="text">16$</p>
+            </div>
+    
+        </li>
+        <li class="menu-item drink">
+            <img src="../public/images/hot-beverages.png" alt="menu3">
+            <div>
+    
+                <h3 class="name">Beverages</h3>
+                <p class="text">40$</p>
+            </div>
+    
+        </li>
+        <li class="menu-item food">
+                <img src="../public/images/burger-frenchfries.png" alt="menu4">
+                <div>
+
+                    <h3 class="name">Burger</h3>
+                    <p class="text">70$</p>
+                </div>
+        </li>
+        <li class="menu-item food">
+            <img src="../public/images/special-combo.png" alt="menu5">
+            <div>
+
+                <h3 class="name">Combo</h3>
+                <p class="text">60$</p>
+            </div>
+    </li>
+
+    </li>
+    <li class="menu-item dessert">
+        <img src="../public/images/desserts.png" alt="menu6">
+        <div>
+
+            <h3 class="name">Ice Cream</h3>
+            <p class="text">18$</p>
+        </div>
+
+    </li>
+    <li class="menu-item dessert">
+        <img src="../public/images/refreshment.png" alt="menu7">
+        <div>
+
+            <h3 class="name">Referch Jouse</h3>
+            <p class="text">20$</p>
+        </div>
+
+    </li>
+    <li class="menu-item dessert">
+        <img src="../public/images/menu-7.png" alt="menu8">
+        <div>
+
+            <h3 class="name">Lattiah</h3>
+            <p class="text">30$</p>
+        </div>
+
+    </li>
+
+</section>
+
+<!-- Reservation Section -->
+<section id="reservation" class="py-5">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2>Book Your Table</h2>
+            <div class="title-underline"></div>
+            <p class="text-muted">Reserve your spot now and enjoy a unique experience</p>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="reservation-form-container">
+                    <!--Design Form-->
+                    <form id="reservationForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="customerName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="Name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="customerEmail" class="form-label">Email *</label>
+                                <input type="email" class="form-control" id="customerEmail" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="customerPhone" class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-control" id="Phone" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="numberOfGuests" class="form-label">Number of Guests *</label>
+                                <!--Drop down List-->
+                                <select class="form-select" id="Guests" required>
+                                    <option value="">Choose...</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="reservationDate" class="form-label">Date *</label>
+                                <input type="date" class="form-control" id="Date" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="reservationTime" class="form-label">Time *</label>
+                                <input type="time" class="form-control" id="Time" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="specialRequests" class="form-label">Special Requests</label>
+                            <textarea class="form-control" id="specialRequests" rows="3" placeholder="Any notes or special requests..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-calendar-check"></i> Confirm Reservation
+                            </button>
+                        </div>
+                    </form>
+                    <div id="reservationMessage" class="mt-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="py-5 bg-light">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2>Gallery</h2>
+            <div class="title-underline"></div>
+        </div>
+        <!--Gallery Items by external sorce to make some differences-->
+        <div class="row g-3">
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400" alt="Coffee" class="img-fluid rounded"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400" alt="Latte" class="img-fluid rounded"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400" alt="Cafe" class="img-fluid rounded"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=400" alt="Dessert" class="img-fluid rounded"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400" alt="Coffee Art" class="img-fluid rounded"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400" alt="Interior" class="img-fluid rounded"></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2>Contact Us</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="contact-info">
+                    <h4 class="mb-4">Contact Information</h4>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h5>Address</h5>
+                            <p>Gaza City, Palestine</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h5>Phone</h5>
+                            <p>+970 59 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h5>Email</h5>
+                            <p>info@lotuscafe.ps</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h5>Working Hours</h5>
+                            <p>Saturday - Thursday: 8:00 AM - 12:00 AM</p>
+                            <p>Friday: 2:00 PM - 12:00 AM</p>
+                        </div>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <!--For contact design -->
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label for="contactName" class="form-label">Name *</label>
+                        <input type="text" class="form-control" id="contactName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactEmail" class="form-label">Email *</label>
+                        <input type="email" class="form-control" id="contactEmail" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactPhone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="contactPhone">
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactSubject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="contactSubject">
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactMessageText" class="form-label">Message *</label>
+                        <textarea class="form-control" id="contactMessageText" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+                <div id="contactStatus" class="mt-3"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-0">&copy; 2026 Lotus Cafe. All Rights Reserved.</p>
+        <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> in Palestine</p>
+    </div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!--Supabse link-->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Code JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
